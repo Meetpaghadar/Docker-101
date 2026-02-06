@@ -1,1 +1,5 @@
-* .parquet
+*.parquet
+
+venv/
+.venv/
+env/
